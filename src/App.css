@@ -1,0 +1,73 @@
+.app-shell {
+  min-height: 100vh;
+}
+
+.theme-light {
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+.theme-dark {
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+.app-header {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 1rem 1.5rem;
+  background: #ffffff;
+}
+
+.theme-dark .app-header {
+  background: #111827;
+  border-bottom-color: #334155;
+}
+
+.app-title {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.app-nav {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.75rem;
+}
+
+.app-nav a {
+  color: inherit;
+}
+
+.app-actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 0.75rem;
+}
+
+.app-actions p {
+  margin: 0;
+}
+
+.app-main {
+  padding: 1.5rem;
+}
+
+.products-grid {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.product-item {
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  padding: 1rem;
+  background: #ffffff;
+}
+
+.theme-dark .product-item {
+  background: #1e293b;
+  border-color: #334155;
+}
